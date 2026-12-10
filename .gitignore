@@ -1,0 +1,13 @@
+# Playable files belong in Releases, never in Git history.
+*.rar
+*.zip
+*.7z
+Progression-R25.part*.bin
+*.partial
+*.joining-*
+R25-Download/
+Runtime/
+Saves/
+SessionReports/
+progression-install.json
+Player.log

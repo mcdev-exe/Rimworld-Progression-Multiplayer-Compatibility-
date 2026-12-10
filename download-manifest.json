@@ -1,0 +1,42 @@
+{
+  "Schema": 1,
+  "Repository": "mcdev-exe/Rimworld-Progression-Multiplayer-Compatibility-",
+  "Tag": "r25-first-session",
+  "BuildId": "progression-r25-first-session-94ea34c51e3d",
+  "ArchiveName": "Progression-R25.rar",
+  "ArchiveBytes": 11544864541,
+  "ArchiveSha256": "a3e9ebd83f2d5c05784ec182a1cb80ff8df709d550645a8ff36e364e071d2efa",
+  "PackRoot": "Progression First Session R25",
+  "Parts": [
+    {
+      "Name": "Progression-R25.part01.bin",
+      "Bytes": 1992294400,
+      "Sha256": "fa077faefc736a3acb1696ec0ab7328d88331e17a2406345ebf86cd56d7e24c9"
+    },
+    {
+      "Name": "Progression-R25.part02.bin",
+      "Bytes": 1992294400,
+      "Sha256": "0a7182762029e030a7ca6e6e72a19f6a3d125cbd5f9ffe77f9c217fdfb84a329"
+    },
+    {
+      "Name": "Progression-R25.part03.bin",
+      "Bytes": 1992294400,
+      "Sha256": "8a641a1ea7683ba512448a931a60d9e12e99d4f593d226bae7535aa54afe7671"
+    },
+    {
+      "Name": "Progression-R25.part04.bin",
+      "Bytes": 1992294400,
+      "Sha256": "0e837bf1afbb3c5d1f383bb1748f712336685b14dffc55f2f38b4fd1cc451f60"
+    },
+    {
+      "Name": "Progression-R25.part05.bin",
+      "Bytes": 1992294400,
+      "Sha256": "06e939a06071117f721ff5316ba5c402928645447ce6a93f02f5edb8ec6d3ccf"
+    },
+    {
+      "Name": "Progression-R25.part06.bin",
+      "Bytes": 1583392541,
+      "Sha256": "837e37d16aaea842140891a3b9c236bcde6ff4fb36c53d32633b233298290569"
+    }
+  ]
+}
