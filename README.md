@@ -44,6 +44,8 @@ If an older helper reports **`Join-Path` / "Path is an empty string"** at startu
 
 Setup verifies the exact game files and creates a separate runtime and player-data folder. A newer Steam build is not automatically compatible. If setup reports **“Game source differs”** or a missing file, keep the error and resolve the version mismatch before playing; do not bypass the checks.
 
+If the setup window closes before you can read it, download [Diagnose-R25-Setup.cmd](https://github.com/mcdev-exe/Rimworld-Progression-Multiplayer-Compatibility-/releases/download/r25-first-session/Diagnose-R25-Setup.cmd), put it beside `Setup.cmd` in the extracted pack, and run it. It runs the same setup, keeps the window open, and saves the output under `%LOCALAPPDATA%\Progression First Session R25\SetupReports`. Send the error details or the resulting log when asking for help. The initial file check can take several minutes before the game-folder prompt appears.
+
 All required mods and the configured load order are included. Additional Workshop subscriptions or a separate multiplayer-mod installation are not needed for this package.
 
 ## 3. Launch — both players
