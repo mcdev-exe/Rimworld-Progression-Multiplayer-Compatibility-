@@ -1,5 +1,6 @@
+#requires -Version 5.1
 [CmdletBinding()]
-param([string]$Destination = (Join-Path $PSScriptRoot 'R25-Download'), [switch]$DownloadOnly)
+param([string]$Destination, [switch]$DownloadOnly)
 
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version 2
@@ -169,6 +170,14 @@ function Expand-VerifiedPack {
 if ($MyInvocation.InvocationName -eq '.') { return }
 
 try {
+    # Resolve the default after script initialization, not during parameter binding.
+    # A fresh Windows PowerShell process can have an empty PSScriptRoot there.
+    if ([string]::IsNullOrWhiteSpace($Destination)) {
+        $scriptFile = $PSCommandPath
+        if ([string]::IsNullOrWhiteSpace($scriptFile)) { $scriptFile = $MyInvocation.MyCommand.Path }
+        if ([string]::IsNullOrWhiteSpace($scriptFile)) { throw 'Save this script beside Download-R25.cmd and run that file.' }
+        $Destination = Join-Path ([IO.Path]::GetDirectoryName([IO.Path]::GetFullPath($scriptFile))) 'R25-Download'
+    }
     $base = 'https://github.com/mcdev-exe/Rimworld-Progression-Multiplayer-Compatibility-/releases/download/r25-first-session/'
     $manifestSha256 = 'fb4efedeb7d0e0ccf02c7c7e6dbcfc8a84bd1b6883269cfda2c265eef1bda83a'
     $manifestBytes = 1450

@@ -30,6 +30,8 @@ The package retains **1,555 mod folders / 1,561 active entries**, including Core
 
 If a download is interrupted, run the helper again. It reuses verified completed parts and can resume an incomplete part when the download server supports it. Keep the extracted pack in the same location after setup.
 
+If an older helper reports **`Join-Path` / "Path is an empty string"** at startup, replace only `Download-R25.ps1` with the current file from the R25 release, keeping that exact filename beside `Download-R25.cmd`, then rerun the `.cmd`. Keep any existing `R25-Download` folder. The corrected helper uses the same pack, archive parts, and build ID.
+
 **GitHub's “Source code” ZIP/TAR downloads are repository snapshots, not the complete playable release.** The large mod files are distributed as Release assets.
 
 ## 2. Run setup once — both players
